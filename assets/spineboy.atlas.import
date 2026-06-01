@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://0mg3hkhi5i3a"
+path="res://.godot/imported/spineboy.atlas-b935493b2e9264539d414762320b3afc.spatlas"
+
+[deps]
+
+source_file="res://assets/spineboy.atlas"
+dest_files=["res://.godot/imported/spineboy.atlas-b935493b2e9264539d414762320b3afc.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

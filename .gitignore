@@ -1,0 +1,18 @@
+.godot/
+*.uid
+
+# arquivos de export web
+spine-test.html
+spine-test.js
+spine-test.wasm
+spine-test.side.wasm
+spine-test.pck
+spine-test.png
+spine-test.icon.png
+spine-test.apple-touch-icon.png
+spine-test.audio.worklet.js
+spine-test.audio.position.worklet.js
+*.png.import
+*.atlas.import
+*.spine-json.import
+libspine_godot.web.template_debug.wasm32.nothreads.wasm

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d85mt2who2go"]
+
+[ext_resource type="SpineSkeletonDataResource" path="res://assets/spineboy-data.tres" id="1"]
+[ext_resource type="Script" uid="uid://bi068if4f7jev" path="res://main.gd" id="2"]
+
+[node name="Main" type="Node2D" unique_id=754457728]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1536925518]
+position = Vector2(0, -6)
+
+[node name="Spineboy" type="SpineSprite" parent="." unique_id=641805776]
+skeleton_data_res = ExtResource("1")
+preview_skin = "Default"
+preview_animation = "-- Empty --"
+preview_frame = false
+preview_time = 0.0
+position = Vector2(-24.999939, 138.00003)
+scale = Vector2(0.35, 0.35)
+script = ExtResource("2")

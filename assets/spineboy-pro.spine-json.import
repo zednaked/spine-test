@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.json"
+type="SpineSkeletonFileResource"
+uid="uid://x4h0rh7rcd7w"
+path="res://.godot/imported/spineboy-pro.spine-json-637073f72d40c1bfcedafc9322f4a30f.spjson"
+
+[deps]
+
+source_file="res://assets/spineboy-pro.spine-json"
+dest_files=["res://.godot/imported/spineboy-pro.spine-json-637073f72d40c1bfcedafc9322f4a30f.spjson"]
+
+[params]
+
