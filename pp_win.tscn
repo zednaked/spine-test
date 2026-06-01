@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dcl0bvm5s28gx"]
+
+[ext_resource type="SpineSkeletonDataResource" path="res://assets/pp_win/pp_win-data.tres" id="1"]
+[ext_resource type="Script" uid="uid://b1xi061ihw8uy" path="res://pp_win.gd" id="2"]
+
+[node name="PPWin" type="Control" unique_id=58505017]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="." unique_id=640449597]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PPWinSprite" type="SpineSprite" parent="Control" unique_id=15807360]
+skeleton_data_res = ExtResource("1")
+preview_skin = "default"
+preview_animation = "-- Empty --"
+preview_frame = false
+preview_time = 0.0
+position = Vector2(5.5, 556)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("2")
+
+[node name="Attach" type="SpineBoneNode" parent="Control/PPWinSprite" unique_id=1979079221]
+bone_name = "attach"
+show_behind_parent = true
+position = Vector2(0, -992)
+scale = Vector2(1, -1)
+
+[node name="ValueLabel" type="Label" parent="Control/PPWinSprite/Attach" unique_id=1996651947]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -165.99998
+offset_top = 38.0
+offset_right = 153.00002
+offset_bottom = 147.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1, -1)
+theme_override_font_sizes/font_size = 79
+text = "R$ 10,00"
+horizontal_alignment = 1
+vertical_alignment = 1
