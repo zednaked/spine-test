@@ -1,0 +1,9 @@
+[gd_resource type="SpineSkeletonDataResource" format=3 uid="uid://pp_win_data_res"]
+
+[ext_resource type="SpineAtlasResource" uid="uid://b5jn4pa1lpiu8" path="res://assets/pp_win/pp_win.atlas" id="1"]
+[ext_resource type="SpineSkeletonFileResource" uid="uid://cgmpxbj1luf6q" path="res://assets/pp_win/pp_win.spine-json" id="2"]
+
+[resource]
+atlas_res = ExtResource("1")
+skeleton_file_res = ExtResource("2")
+default_mix = 0.1

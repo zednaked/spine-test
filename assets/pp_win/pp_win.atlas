@@ -1,0 +1,26 @@
+pp_win.png
+	size: 1919, 1077
+	format: RGBA4444
+	filter: Linear, Linear
+	pma: true
+Brilho radial2
+	bounds: 598, 412, 655, 661
+	offsets: 11, 10, 676, 682
+Filtro escuro Ganho
+	bounds: 4, 4, 590, 1069
+Ganhou!
+	bounds: 1257, 507, 658, 175
+	offsets: 0, 1, 658, 176
+Ganhou! Brilho1
+	bounds: 598, 122, 771, 286
+ball
+	bounds: 1659, 365, 137, 138
+	offsets: 1, 3, 139, 141
+body
+	bounds: 1257, 686, 453, 387
+head
+	bounds: 1373, 254, 282, 249
+	offsets: 1, 2, 284, 251
+leg
+	bounds: 1714, 863, 131, 210
+	offsets: 1, 0, 132, 210
